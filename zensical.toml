@@ -10,16 +10,7 @@ site_name = "Documentation"
 # repo_name = "user/repo"
 # edit_uri = "edit/main/docs/"
 
-nav = [
-  "Automation and New Tasks How Technology Displaces and Reinstates Labor.md",
-  "The Vanishing Advantage of Specialization AI, Knowledge Utilization, and the Boundary of the Firm.md",
-  "Automation and Jobs When Technology Boosts Employment.md",
-  "Artificial Intelligence and Jobs The Role of Demand.md",
-  "AI and Our Economic Future.md",
-  "Why Are There Still So Many Jobs The History and Future of Workplace Automation.md",
-  "Legislation, Regulation and Litigation Demand for U.S. Legal.md",
-  "allen2009.md"
-]
+
 
 extra_css = ["stylesheets/extra.css"]
 extra_javascript = [
